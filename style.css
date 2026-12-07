@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: dark;
+  font-family: "DM Sans", sans-serif;
+  background: #10131d;
+  color: #f5f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgb(91 74 190 / 22%), transparent 48%),
+    #10131d;
+}
+
+.game {
+  width: min(100%, 560px);
+  padding: 44px 38px 30px;
+  text-align: center;
+  background: rgb(25 29 43 / 88%);
+  border: 1px solid #303549;
+  border-radius: 24px;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 30%);
+}
+
+.eyebrow,
+.score-label,
+.footer {
+  color: #a4a9bd;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #a99bff;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2rem, 8vw, 3.2rem);
+  line-height: 1.1;
+  letter-spacing: -0.06em;
+}
+
+h1 span {
+  color: #a99bff;
+}
+
+.intro {
+  margin: 14px 0 28px;
+  color: #a4a9bd;
+}
+
+.scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+  padding: 20px;
+  background: #151927;
+  border: 1px solid #303549;
+  border-radius: 16px;
+}
+
+.score {
+  display: grid;
+  gap: 4px;
+}
+
+.score strong {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2rem;
+}
+
+.score-divider {
+  color: #626a81;
+  font-size: 1.5rem;
+}
+
+.score-label {
+  font-size: 0.65rem;
+}
+
+.result {
+  min-height: 1.8rem;
+  margin: 26px 0 4px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.round-details {
+  min-height: 1.5rem;
+  margin: 0 0 23px;
+  color: #a4a9bd;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.choice {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 18px 8px;
+  color: #f5f6fb;
+  font: inherit;
+  font-weight: 600;
+  background: #22273a;
+  border: 1px solid #373d55;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
+}
+
+.choice span:first-child {
+  font-size: 2rem;
+}
+
+.choice:hover,
+.choice:focus-visible {
+  transform: translateY(-4px);
+  background: #302c50;
+  border-color: #a99bff;
+}
+
+.choice:focus-visible,
+.reset:focus-visible {
+  outline: 3px solid #c5bcff;
+  outline-offset: 3px;
+}
+
+.reset {
+  margin-top: 24px;
+  padding: 9px 16px;
+  color: #c4c8d6;
+  font: inherit;
+  font-size: 0.9rem;
+  background: transparent;
+  border: 1px solid #42485f;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.reset:hover {
+  color: #fff;
+  border-color: #a99bff;
+}
+
+.footer {
+  margin: 28px 0 0;
+  font-size: 0.62rem;
+}
+
+@media (max-width: 420px) {
+  .game {
+    padding: 34px 20px 24px;
+  }
+
+  .scoreboard {
+    gap: 24px;
+  }
+
+  .choices {
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
