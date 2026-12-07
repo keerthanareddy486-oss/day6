@@ -39,11 +39,11 @@ public class RockPaperScissors {
                     System.out.println("Computer wins this round!");
                 }
 
-                System.out.println("Score — You: " + playerScore + ", Computer: " + computerScore);
+                System.out.println("Score - You: " + playerScore + ", Computer: " + computerScore);
             }
         }
 
-        System.out.println("\nFinal score — You: " + playerScore + ", Computer: " + computerScore);
+        System.out.println("\nFinal score - You: " + playerScore + ", Computer: " + computerScore);
         System.out.println("Thanks for playing!");
     }
 
